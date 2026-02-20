@@ -1,0 +1,34 @@
+<svg width="600" height="300" viewBox="0 0 600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Background -->
+<!-- <rect width="600" height="300" fill="#DAE5F5"/> -->
+
+<!-- Giant Notebook -->
+<rect x="200" y="50" width="180" height="220" rx="10" fill="#F4E04D" stroke="#333" stroke-width="2"/>
+<rect x="200" y="50" width="20" height="220" rx="2" fill="#E0E0E0" stroke="#333" stroke-width="1"/>
+<!-- Spiral Binding -->
+<circle cx="210" cy="70" r="5" fill="#333"/>
+<circle cx="210" cy="100" r="5" fill="#333"/>
+<circle cx="210" cy="130" r="5" fill="#333"/>
+<circle cx="210" cy="160" r="5" fill="#333"/>
+<circle cx="210" cy="190" r="5" fill="#333"/>
+<circle cx="210" cy="220" r="5" fill="#333"/>
+
+<!-- Giant Pencil -->
+<path d="M450 150 L150 150 L130 160 L150 170 L450 170 L450 150Z" fill="#F4E04D" stroke="#333" stroke-width="2"/>
+<path d="M150 150 L130 160 L150 170 Z" fill="#E0E0E0" stroke="#333" stroke-width="1"/> <!-- Tip holder -->
+<path d="M130 160 L120 160" stroke="#333" stroke-width="2"/> <!-- Tip point -->
+
+<!-- Simple Abstract People -->
+<!-- Person 1 (Carrying pencil left) -->
+<circle cx="150" cy="200" r="15" fill="#FFC107"/>
+<path d="M150 215 L150 250 M150 250 L140 280 M150 250 L160 280 M150 230 L130 240 M150 230 L170 240" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+
+<!-- Person 2 (Standing right of notebook) -->
+<circle cx="420" cy="180" r="15" fill="#FF5722"/>
+<path d="M420 195 L420 240 M420 240 L410 270 M420 240 L430 270 M420 210 L400 200 M420 210 L440 200" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+
+<!-- Person 3 (Sitting on pencil right) -->
+<circle cx="400" cy="130" r="15" fill="#03A9F4"/>
+<path d="M400 145 L400 150" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+
+</svg>

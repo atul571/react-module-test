@@ -1,0 +1,43 @@
+:root {
+  --primary-color: #001f8b; /* Example dark blue as per some notes apps */
+  --secondary-color: #16008b;
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --sidebar-bg: #fff;
+  --selected-group-bg: #2f2f2f17;
+  --modal-overlay: rgba(0, 0, 0, 0.5);
+  --input-bg: #E8E8E8;
+  --timestamp-color: #353535;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif; /* Standard readable font */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Prevent body scroll, handle in components */
+  background-color: var(--bg-color);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

@@ -1,0 +1,98 @@
+.sidebar {
+    width: 25%;
+    height: 100vh;
+    background-color: var(--sidebar-bg);
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #ddd;
+    position: relative;
+    padding-top: 20px;
+}
+
+.header {
+    padding: 0 30px 20px 30px;
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.groupList {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.groupItem {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px 10px 30px;
+    cursor: pointer;
+    border-radius: 10px 0 0 10px;
+    margin-left: 10px;
+    transition: background-color 0.2s;
+}
+
+.groupItem:hover {
+    background-color: #f5f5f5;
+}
+
+.selected {
+    background-color: #2F2F2F2B;
+    /* Hex with opacity */
+}
+
+.groupItem.selected:hover {
+    background-color: #2F2F2F2B;
+}
+
+.groupIcon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.groupName {
+    font-size: 1.1rem;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.addButton {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #16008B;
+    color: white;
+    font-size: 2.5rem;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        border-right: none;
+    }
+}

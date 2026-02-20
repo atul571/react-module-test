@@ -1,0 +1,177 @@
+.noteArea {
+    width: 75%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #DAE5F5;
+}
+
+.header {
+    background-color: #001F8B;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+}
+
+.backButton {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    margin-right: 15px;
+    cursor: pointer;
+    display: none;
+    /* Hidden by default on desktop */
+}
+
+.groupIcon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-right: 15px;
+}
+
+.groupName {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.notesList {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.inputArea {
+    background-color: #001F8B;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.inputWrapper {
+    width: 100%;
+    max-width: 95%;
+    /* Adjust width */
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    position: relative;
+    display: flex;
+}
+
+.inputWrapper textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    resize: none;
+    min-height: 100px;
+    font-size: 1.1rem;
+    font-family: inherit;
+    padding-right: 40px;
+    /* Space for button */
+}
+
+.sendButton {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.3s;
+}
+
+.sendButton:disabled {
+    cursor: not-allowed;
+}
+
+/* Empty State Styles */
+.emptyState {
+    width: 75%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #DAE5F5;
+    text-align: center;
+    position: relative;
+    /* For absolute positioning if needed, or flex ensures fill */
+}
+
+.emptyContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    /* Take up available space to push footer down */
+}
+
+.emptyContent img {
+    max-width: 50%;
+    margin-bottom: 20px;
+}
+
+.emptyContent h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: black;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.emptyContent p {
+    font-size: 1.3rem;
+    color: #292929;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.encryptionInfo {
+    margin-bottom: 40px;
+    /* Space from bottom */
+    font-size: 1rem;
+    color: #292929;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.lockIcon {
+    font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+
+    .noteArea,
+    .emptyState {
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 100;
+    }
+
+    .backButton {
+        display: block;
+    }
+
+    .emptyState {
+        display: none;
+        /* Hide empty state on mobile if viewing sidebar logic applies */
+    }
+}

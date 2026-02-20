@@ -1,0 +1,106 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--modal-overlay);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.modal h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.inputGroup label {
+    font-weight: 500;
+    font-size: 1.1rem;
+    width: 120px;
+}
+
+.inputGroup input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 1rem;
+}
+
+.colorOptions {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+}
+
+.colorCircle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.colorCircle:hover {
+    transform: scale(1.1);
+}
+
+.colorCircle.selected {
+    border: 2px solid black;
+}
+
+.buttonGroup {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.createButton {
+    background-color: #001F8B;
+    color: white;
+    padding: 10px 40px;
+    border: none;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+    .modal {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .inputGroup {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .inputGroup label {
+        width: 100%;
+    }
+}
